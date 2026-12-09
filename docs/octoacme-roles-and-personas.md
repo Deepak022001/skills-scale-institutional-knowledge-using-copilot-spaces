@@ -79,3 +79,20 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
 
+## Additional Supporting Roles & Personas
+
+### Engineering Lead / Tech Lead
+- **Responsibilities:** Guides technical architecture, reviews complex pull requests, resolves technical dependencies, and ensures code quality and CI/CD standards are met.
+- **Collaboration:** Partners with the Product Manager during backlog estimation, supports Developers on implementation choices, and coordinates with QA on test coverage and release readiness.
+
+### UX / Product Designer
+- **Responsibilities:** Designs user workflows, wireframes, and prototypes; conducts usability validation; and defines UI/UX acceptance criteria.
+- **Collaboration:** Works closely with the Product Manager during project initiation and planning, hands off design specs to Developers, and reviews implemented UI with QA before release.
+
+### Security & Compliance Reviewer
+- **Responsibilities:** Evaluates security risks, reviews dependency and code-scanning alerts, and verifies compliance requirements prior to production deployments.
+- **Collaboration:** Advises the Project Manager on risk register entries and signs off with Developers and QA during release readiness checks.
+
+### Executive Sponsor
+- **Responsibilities:** Champions strategic alignment, approves major scope or budget changes, and resolves high-severity organizational blockers.
+- **Collaboration:** Receives monthly stakeholder updates and escalations from the Project Manager and Product Manager when decisions exceed team-level authority.
